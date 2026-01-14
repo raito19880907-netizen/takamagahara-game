@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>高天原・言靈試煉（C 架構模板）</title>
+  <link rel="stylesheet" href="theme/theme.css"/>
+</head>
+<body>
+  <div id="app">
+    <aside class="panel">
+      <h1>玩家資訊 <span class="badge" id="pTitle">言靈行者</span></h1>
+
+      <div class="kv"><div class="k">名稱</div><div class="v" id="pName">-</div></div>
+      <div class="kv"><div class="k">等級</div><div class="v" id="pLv">Lv.1</div></div>
+      <div class="kv"><div class="k">金幣</div><div class="v" id="pGold">0</div></div>
+      <div class="kv"><div class="k">生命</div><div class="v" id="pHp">20 / 20</div></div>
+
+      <div style="margin-top:12px" class="small">改名會重置（依你原本規則）</div>
+      <input id="nameInput" class="input" placeholder="輸入玩家名稱"/>
+      <div class="row" style="margin-top:10px">
+        <button class="btn" id="applyName">套用名稱</button>
+      </div>
+
+      <div style="margin-top:14px" class="small">
+        這是 C 方案模板：引擎/內容/換皮分離。下一步會把 5 關題型與題庫完整接回來。
+      </div>
+    </aside>
+
+    <main class="main">
+      <img id="map" class="mapimg" alt="map"/>
+      <div id="dotLayer"></div>
+
+      <!-- plugin-style shop entry -->
+      <div id="shopPluginBtn">
+        <img alt="shop"/>
+        <div>
+          <div class="t">神使商店</div>
+          <div class="s">祝具奉納所</div>
+        </div>
+      </div>
+
+      <!-- Shop Modal -->
+      <div class="modal hidden" id="shopModal">
+        <div class="card">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle">神使商店</div>
+              <div class="cardSub">祝具奉納所｜請選擇要奉納的物品</div>
+            </div>
+            <button class="btn" id="closeShop">離開</button>
+          </div>
+          <div class="grid" id="shopGrid"></div>
+        </div>
+      </div>
+
+      <!-- Stage Modal -->
+      <div class="modal hidden" id="stageModal">
+        <div class="card">
+          <div class="cardHeader">
+            <div>
+              <div class="cardTitle" id="stageTitle">關卡</div>
+              <div class="cardSub">關卡內容將由 stageEngine 驅動</div>
+            </div>
+            <button class="btn" id="closeStage">離開</button>
+          </div>
+          <div class="grid" id="stageBody" style="grid-template-columns:1fr; align-content:start;"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

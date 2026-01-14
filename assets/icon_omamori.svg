@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd6a8"/><stop offset="1" stop-color="#ffb07a"/>
+    </linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e65b5b"/><stop offset="1" stop-color="#b82121"/>
+    </linearGradient>
+  </defs>
+  <rect x="72" y="40" rx="28" ry="28" width="112" height="168" fill="url(#g)" stroke="#ffffff" stroke-width="6"/>
+  <path d="M92 72h72c6 0 10 4 10 10v46c0 34-30 62-46 72-16-10-46-38-46-72V82c0-6 4-10 10-10z" fill="#fff7ef" opacity=".85"/>
+  <path d="M92 72h72c6 0 10 4 10 10v14H82V82c0-6 4-10 10-10z" fill="url(#r)"/>
+  <circle cx="128" cy="108" r="20" fill="#ffd58c" stroke="#d08a3a" stroke-width="4"/>
+  <text x="128" y="114" text-anchor="middle" font-family="serif" font-size="18" fill="#7a2c2c">言</text>
+  <path d="M128 32c0 0 10 10 10 18 0 6-4 12-10 12s-10-6-10-12c0-8 10-18 10-18z" fill="#6b4a2f"/>
+  <path d="M128 210c0 0 12 8 12 18 0 6-5 10-12 10s-12-4-12-10c0-10 12-18 12-18z" fill="#6b4a2f"/>
+</svg>
